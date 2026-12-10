@@ -1,0 +1,19 @@
+{
+  "name": "Violão Fácil Pro",
+  "short_name": "Violão Fácil",
+  "description": "Aulas de violão, acordes, batidas e afinador offline",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
